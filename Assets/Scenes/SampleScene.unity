@@ -129,8 +129,9 @@ GameObject:
   m_Component:
   - component: {fileID: 359220637}
   - component: {fileID: 359220638}
+  - component: {fileID: 359220639}
   m_Layer: 0
-  m_Name: Square
+  m_Name: FacingIndicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -206,6 +207,19 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &359220639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 359220636}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e33469b98e27aa045b4222c9d7f16d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  distance: 0.6
 --- !u!1 &497221657
 GameObject:
   m_ObjectHideFlags: 0
@@ -219,6 +233,10 @@ GameObject:
   - component: {fileID: 497221659}
   - component: {fileID: 497221658}
   - component: {fileID: 497221662}
+  - component: {fileID: 497221663}
+  - component: {fileID: 497221666}
+  - component: {fileID: 497221665}
+  - component: {fileID: 497221664}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -374,6 +392,60 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 5
+--- !u!114 &497221663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497221657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb412c3139bdbb442a690cdf56058791, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &497221664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497221657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3be3b84d46e2c4140823657b36b3f93f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxValue: 100
+  regenRate: 25
+  regenDelay: 0
+--- !u!114 &497221665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497221657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60f246779fc7e2c48b9dae0d90fea6bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxValue: 100
+  regenRate: 5
+--- !u!114 &497221666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497221657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55f509f38cb51fb41a74ed93778c0ef2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxValue: 100
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
